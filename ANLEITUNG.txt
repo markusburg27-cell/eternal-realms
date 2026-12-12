@@ -1,0 +1,10 @@
+ETERNAL REALMS – iPhone Edition 0.2
+
+1. ZIP entpacken.
+2. index.html, manifest.webmanifest, sw.js und alle PNG-Symbole gemeinsam auf einen HTTPS-Webhost hochladen. Beispiel: GitHub Pages (öffentliches Repository mit diesen Dateien im Hauptordner; Settings > Pages > Deploy from a branch > main / root).
+3. Die veröffentlichte HTTPS-Adresse auf dem iPhone in Safari öffnen.
+4. Teilen > Zum Home-Bildschirm > Hinzufügen. Falls angeboten, Als Web-App öffnen aktivieren.
+5. Einmal online öffnen, damit der Offline-Cache aufgebaut wird.
+
+Spielstand: lokal auf diesem Gerät und in diesem Browser/App-Kontext; kein Cloud-Sync. Das Löschen von Websitedaten kann den Spielstand entfernen. Die bisherige lokale HTML-Version hat einen anderen Speicherbereich.
+Die App wurde nicht auf einem echten iPhone getestet.
