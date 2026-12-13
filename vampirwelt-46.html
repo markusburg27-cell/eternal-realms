@@ -133,7 +133,7 @@ for(const side of [-1,1]){for(let j=0;j<2;j++){const dist=25+j*9;const hx=dx*dis
 if((hx<-27&&Math.abs(hz)<17)||(hz<-29&&Math.abs(hx)<16)||lakeMetric(hx,hz)<1.75||hx>15&&hz<-18&&hz>-36||hx<0||hz>0&&hx<14)continue;
 house(hx,hz,5.5,4.6,4.8+((i+j+(side+1))*0.7)%2,Math.atan2(-nx*side,-nz*side),i+j);
 }
-if(lakeMetric(dx*20+nx*side*3.65,dz*20+nz*side*3.65)>1.2)lantern(dx*20+nx*side*3.65,dz*20+nz*side*3.65);
+{let lx=dx*20+nx*side*3.65,lz=dz*20+nz*side*3.65;const theta=(Math.atan2(lz,lx)+Math.PI*2)%(Math.PI*2);if(theta>=Math.PI*.56&&theta<=Math.PI*1.35){const rad=15.9/Math.hypot(lx,lz);lx*=rad;lz*=rad}if(lakeMetric(lx,lz)>1.2)lantern(lx,lz);}
 }
 }
 // Market stalls tucked between radial roads; preserve the main walking routes.
