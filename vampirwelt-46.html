@@ -309,15 +309,16 @@ for(const zf of [-2.4,2.4])box(5.92,.17,.13,wood,0,3.05,zf,g);
 box(1.0,2.25,.12,doorMaterial,0,1.13,-2.39,g);
 if(shops){box(1.06,2.4,.15,doorMaterial,-1.98,1.22,2.42,g);for(const xx of [.08,1.9]){box(1.55,1.65,.17,wood,xx,1.45,2.42,g);box(1.36,1.43,.10,facadeGlass,xx,1.45,2.53,g);box(.055,1.45,.12,iron,xx,1.45,2.60,g)}const aw=box(5.55,.07,.95,shopAwning[i%3],0,2.77,2.83,g);aw.rotation.x=.18;box(5.55,.19,.06,shopAwning[i%3],0,2.6,3.29,g);const sign=mesh(new T.PlaneGeometry(2.4,.48),shopSignMat(shopNames[i%shopNames.length]),0,3.43,2.49,g);sign.castShadow=false;}
 else{box(1.05,2.35,.13,doorMaterial,0,1.18,2.39,g);for(const s of [-1,1])box(1.15,1.25,.11,facadeGlass,s*1.65,1.65,2.39,g)}
-facadeDetails(g,height,shops);obstacles.push([x,z,3.15,2.55,g.rotation.y]);}
+facadeDetails(g,height,shops);if(shops)g.scale.x=.72;obstacles.push([x,z,shops?3.15*.72:3.15,2.55,g.rotation.y]);}
 // Layout from the annotated map: shops in a western half-circle, two parallel residential arcs.
 const layoutArcs=[{cx:0,cz:0,r:25,start:Math.PI*.56,end:Math.PI*1.56,count:12,shops:true},{cx:0,cz:0,r:36,start:Math.PI*.64,end:Math.PI*1.36,count:10,shops:false},{cx:0,cz:0,r:50,start:Math.PI*.64,end:Math.PI*1.36,count:13,shops:false}];
 for(const arc of layoutArcs){for(let i=0;i<arc.count;i++){let t=arc.start+(arc.end-arc.start)*(i+.5)/arc.count;if(arc.shops){
 // Remove the three northernmost shop buildings crossing the castle approach.
 // Open two passages between existing houses near 145 and 215 degrees.
 if(i>=9)continue;
-if(i===2)t-=.075;if(i===3)t+=.075;
-if(i===6)t-=.075;if(i===7)t+=.075;
+// Uniform spacing avoids overlapping shop corners; the two existing passages remain slightly wider.
+if(i===2)t-=.018;if(i===3)t+=.018;
+if(i===6)t-=.018;if(i===7)t+=.018;
 }const x=arc.cx+Math.cos(t)*arc.r,z=arc.cz+Math.sin(t)*arc.r;districtHouse(x,z,0,i,arc.shops,Math.atan2(-x,-z));}}
 
 const newPaths=[];function onNewPath(x,z){return newPaths.some(p=>p.points.some(([a,b])=>Math.hypot(x-a,z-b)<p.width*.5+1))}
