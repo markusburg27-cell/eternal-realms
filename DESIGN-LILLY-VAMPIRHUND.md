@@ -3,7 +3,7 @@
 ## Bestätigtes Konzept
 - Ständiger Begleiter von Vampirprinzessin Lilly im Spiel.
 - Charakterdesign nach dem bereitgestellten Hundefoto und dem daraus entstandenen Vampirhund-Konzeptbild: kleiner hellbrauner Hund, rote Augen, schwarz-rote Rüstung, silberne Ornamente und Rubine.
-- Name noch offen.
+- Name: Taco.
 
 ## Optionale Ideen
 - Geheime Gänge erschnüffeln, seltene schwarze Blumen aufspüren, Lilly in die Menschenwelt begleiten.
