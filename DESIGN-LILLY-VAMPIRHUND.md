@@ -10,3 +10,7 @@
 - Begleiter-KI, Folgebewegung und Verhalten bei Flug und Portalreisen später entwickeln.
 
 Status: Designkonzept, noch nicht implementiert. Bilddatei nicht im Repository enthalten. Entwicklungscheckpoint 4.5 unverändert.
+
+## Bestätigte Begleiterfunktion
+- Schaltfläche „Taco rufen“: Taco läuft auf Zuruf zu Lilly, wedelt mit dem Schwanz und folgt ihr weiter.
+- Noch nicht programmiert.
