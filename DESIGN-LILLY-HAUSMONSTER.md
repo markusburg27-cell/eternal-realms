@@ -17,3 +17,8 @@ Mip Mip = Hallo; Wubbel = Ich freue mich; Grum Grum = Ich habe Hunger; Flibbi = 
 Lissy öffnet Pflanzen-Durchgänge und findet Blumen; kleines Monster hebt Reparaturzutaten und lässt die Brille des schlauen Monsters schweben; schlaues Monster steuert Wasserfall, erschafft Wasserblasen und kennt das Portalrezept.
 
 Status: Konzept, noch nicht implementiert. Entwicklungscheckpoint 4.5 unverändert.
+
+## Bestätigte Namen
+- Lissy – Pflanzenmagie.
+- Mippo – kleines freches Hausmonster mit Schwebemagie.
+- Leo – schlaues Hausmonster mit Brille und Wassermagie.
